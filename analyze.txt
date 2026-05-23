@@ -1,0 +1,31 @@
+Analyzing Flutter...                                            
+
+warning • Unused import: 'package:flutter/material.dart' • lib/app/router/app_router.dart:1:8 • unused_import
+  error • The named parameter 'useM3HeadlineStyles' isn't defined • lib/app/theme/app_theme.dart:19:9 • undefined_named_parameter
+   info • 'useTextTheme' is deprecated and shouldn't be used. This property has been replaced by the more aptly named useMaterial3Typography property and no longer has any function in V8 and will be removed in v9.0.0 • lib/app/theme/app_theme.dart:20:9 • deprecated_member_use
+  error • The named parameter 'useM3HeadlineStyles' isn't defined • lib/app/theme/app_theme.dart:41:9 • undefined_named_parameter
+   info • 'useTextTheme' is deprecated and shouldn't be used. This property has been replaced by the more aptly named useMaterial3Typography property and no longer has any function in V8 and will be removed in v9.0.0 • lib/app/theme/app_theme.dart:42:9 • deprecated_member_use
+  error • Undefined name 'context' • lib/core/extensions/context_extensions.dart:4:35 • undefined_identifier
+  error • Missing concrete implementations of 'getter mixin _$UserModel on Object.email', 'getter mixin _$UserModel on Object.firstName', 'getter mixin _$UserModel on Object.id', 'getter mixin _$UserModel on Object.lastName', and 3 more • lib/features/auth/data/models/user_model.dart:8:7 • non_abstract_class_inherits_abstract_member
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/features/auth/data/models/user_model.dart:12:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/features/auth/data/models/user_model.dart:13:6 • invalid_annotation_target
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:66:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:67:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:71:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:103:59 • deprecated_member_use
+warning • The value of the field '_searchQuery' isn't used • lib/features/dashboard/presentation/pages/dashboard_page.dart:20:10 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:102:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:142:72 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:184:74 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:214:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:245:49 • deprecated_member_use
+warning • The value of the local variable 'isDark' isn't used • lib/features/dashboard/presentation/pages/dashboard_page.dart:270:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:284:97 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:361:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:404:36 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:510:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:39:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:61:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:68:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:193:62 • deprecated_member_use
+

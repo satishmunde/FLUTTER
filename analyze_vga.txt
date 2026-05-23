@@ -1,0 +1,100 @@
+Analyzing Flutter...                                            
+
+   info • The method is used to change a property • lib/app/providers/theme_provider.dart:14:8 • use_setters_to_change_properties
+warning • Unused import: 'package:flutter/material.dart' • lib/app/router/app_router.dart:1:8 • unused_import
+   info • Sort directive sections alphabetically • lib/app/router/app_router.dart:3:1 • directives_ordering
+   info • Sort directive sections alphabetically • lib/app/router/app_router.dart:6:1 • directives_ordering
+   info • Use 'package:' imports for files in the 'lib' directory • lib/app/theme/app_theme.dart:3:8 • always_use_package_imports
+   info • Use 'package:' imports for files in the 'lib' directory • lib/app/theme/app_theme.dart:4:8 • always_use_package_imports
+   info • The value of the argument is redundant because it matches the default value • lib/app/theme/app_theme.dart:16:21 • avoid_redundant_argument_values
+   info • Unnecessary use of a 'double' literal • lib/app/theme/app_theme.dart:20:24 • prefer_int_literals
+   info • The value of the argument is redundant because it matches the default value • lib/app/theme/app_theme.dart:37:21 • avoid_redundant_argument_values
+   info • Unnecessary use of a 'double' literal • lib/app/theme/app_theme.dart:41:24 • prefer_int_literals
+   info • The value of the argument is redundant because it matches the default value • lib/core/di/di.dart:14:15 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/core/di/di.dart:15:20 • avoid_redundant_argument_values
+   info • Closure should be a tearoff • lib/core/di/di.dart:28:17 • unnecessary_lambdas
+   info • Constructor declarations should be before non-constructor declarations • lib/core/errors/failures.dart:6:9 • sort_constructors_first
+   info • Unnecessary use of a 'double' literal • lib/core/extensions/context_extensions.dart:17:30 • prefer_int_literals
+   info • Unnecessary use of a 'double' literal • lib/core/extensions/context_extensions.dart:18:31 • prefer_int_literals
+   info • Unnecessary use of a 'double' literal • lib/core/extensions/context_extensions.dart:19:30 • prefer_int_literals
+   info • Unnecessary use of a 'double' literal • lib/core/extensions/context_extensions.dart:20:35 • prefer_int_literals
+   info • Closure should be a tearoff • lib/core/network/api_result.dart:25:16 • unnecessary_lambdas
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/api_result.dart:30:11 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/api_result.dart:33:11 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/api_result.dart:39:9 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/api_result.dart:45:9 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/dio_client.dart:12:3 • sort_constructors_first
+   info • Catch clause should use 'on' to specify the type of exception being caught • lib/core/network/dio_client.dart:44:7 • avoid_catches_without_on_clauses
+   info • Catch clause should use 'on' to specify the type of exception being caught • lib/core/network/dio_client.dart:68:7 • avoid_catches_without_on_clauses
+   info • Unnecessary type annotation on a local variable • lib/core/network/dio_client.dart:83:9 • omit_local_variable_types
+   info • Invalid use of 'default' member in a switch • lib/core/network/dio_client.dart:98:7 • no_default_cases
+   info • Constructor declarations should be before non-constructor declarations • lib/core/network/interceptors/api_interceptor.dart:9:3 • sort_constructors_first
+   info • An 'async' function should have a 'Future' return type when it doesn't return a value • lib/core/network/interceptors/api_interceptor.dart:12:8 • avoid_void_async
+warning • The generic type 'Response<dynamic>' should have explicit type arguments but doesn't • lib/core/network/interceptors/api_interceptor.dart:31:19 • strict_raw_type
+   info • Sort directive sections alphabetically • lib/core/storage/app_database.dart:5:1 • directives_ordering
+   info • Constructor declarations should be before non-constructor declarations • lib/core/storage/secure_storage.dart:6:3 • sort_constructors_first
+   info • Unnecessary 'await' • lib/core/storage/secure_storage.dart:19:12 • unnecessary_await_in_return
+   info • Unnecessary 'await' • lib/core/storage/secure_storage.dart:34:12 • unnecessary_await_in_return
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/data/datasources/auth_local_datasource.dart:17:3 • sort_constructors_first
+   info • Catch clause should use 'on' to specify the type of exception being caught • lib/features/auth/data/datasources/auth_local_datasource.dart:47:9 • avoid_catches_without_on_clauses
+   info • Unnecessary use of an abstract class • lib/features/auth/data/datasources/auth_remote_datasource.dart:5:16 • one_member_abstracts
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/data/datasources/auth_remote_datasource.dart:12:3 • sort_constructors_first
+  error • Missing concrete implementations of 'getter mixin _$UserModel on Object.email', 'getter mixin _$UserModel on Object.firstName', 'getter mixin _$UserModel on Object.id', 'getter mixin _$UserModel on Object.lastName', and 3 more • lib/features/auth/data/models/user_model.dart:8:7 • non_abstract_class_inherits_abstract_member
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/data/models/user_model.dart:34:11 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/data/repositories/auth_repository_impl.dart:12:3 • sort_constructors_first
+   info • Catch clause should use 'on' to specify the type of exception being caught • lib/features/auth/data/repositories/auth_repository_impl.dart:38:7 • avoid_catches_without_on_clauses
+   info • Catch clause should use 'on' to specify the type of exception being caught • lib/features/auth/data/repositories/auth_repository_impl.dart:51:7 • avoid_catches_without_on_clauses
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/domain/entities/user_entity.dart:8:9 • sort_constructors_first
+   info • Required named parameters should be before optional named parameters • lib/features/auth/domain/entities/user_entity.dart:12:19 • always_put_required_named_parameters_first
+   info • The method '==' should not be overridden in classes not annotated with '@immutable' • lib/features/auth/domain/entities/user_entity.dart:33:3 • avoid_equals_and_hash_code_on_mutable_classes
+   info • The method 'hashCode' should not be overridden in classes not annotated with '@immutable' • lib/features/auth/domain/entities/user_entity.dart:44:3 • avoid_equals_and_hash_code_on_mutable_classes
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/domain/usecases/login_usecase.dart:9:3 • sort_constructors_first
+   info • Use 'const' with the constructor to improve performance • lib/features/auth/domain/usecases/login_usecase.dart:19:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/auth/domain/usecases/login_usecase.dart:26:11 • prefer_const_constructors
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/domain/usecases/logout_usecase.dart:7:3 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/presentation/controllers/auth_controller.dart:19:9 • sort_constructors_first
+   info • Constructor declarations should be before non-constructor declarations • lib/features/auth/presentation/controllers/auth_controller.dart:28:9 • sort_constructors_first
+   info • Closure should be a tearoff • lib/features/auth/presentation/controllers/auth_controller.dart:35:22 • unnecessary_lambdas
+   info • Sort directive sections alphabetically • lib/features/auth/presentation/pages/login_page.dart:3:1 • directives_ordering
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:66:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:67:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:71:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/pages/login_page.dart:103:59 • deprecated_member_use
+   info • Sort directive sections alphabetically • lib/features/dashboard/presentation/pages/dashboard_page.dart:3:1 • directives_ordering
+   info • Sort directive sections alphabetically • lib/features/dashboard/presentation/pages/dashboard_page.dart:4:1 • directives_ordering
+   info • Sort directive sections alphabetically • lib/features/dashboard/presentation/pages/dashboard_page.dart:5:1 • directives_ordering
+warning • The value of the field '_searchQuery' isn't used • lib/features/dashboard/presentation/pages/dashboard_page.dart:20:10 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:102:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:142:72 • deprecated_member_use
+warning • The type of user can't be inferred; a type must be explicitly provided • lib/features/dashboard/presentation/pages/dashboard_page.dart:179:46 • inference_failure_on_untyped_parameter
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:184:74 • deprecated_member_use
+   info • Unnecessary use of a 'double' literal • lib/features/dashboard/presentation/pages/dashboard_page.dart:189:43 • prefer_int_literals
+   info • Unnecessary use of a 'double' literal • lib/features/dashboard/presentation/pages/dashboard_page.dart:212:43 • prefer_int_literals
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:214:45 • deprecated_member_use
+   info • Method invocation or property access on a 'dynamic' target • lib/features/dashboard/presentation/pages/dashboard_page.dart:218:29 • avoid_dynamic_calls
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'String'.  • lib/features/dashboard/presentation/pages/dashboard_page.dart:218:29 • argument_type_not_assignable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:245:49 • deprecated_member_use
+   info • Use a raw string to avoid using escapes • lib/features/dashboard/presentation/pages/dashboard_page.dart:261:47 • use_raw_strings
+warning • The value of the local variable 'isDark' isn't used • lib/features/dashboard/presentation/pages/dashboard_page.dart:270:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:284:97 • deprecated_member_use
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:341:57 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:341:80 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:342:55 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:342:78 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:358:32 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:358:54 • avoid_redundant_argument_values
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:361:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:404:36 • deprecated_member_use
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:444:76 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:479:27 • avoid_redundant_argument_values
+   info • The value of the argument is redundant because it matches the default value • lib/features/dashboard/presentation/pages/dashboard_page.dart:487:27 • avoid_redundant_argument_values
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/presentation/pages/dashboard_page.dart:510:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:39:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:61:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:68:65 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/settings/presentation/pages/settings_page.dart:193:62 • deprecated_member_use
+   info • Unnecessary use of a 'double' literal • lib/features/settings/presentation/pages/settings_page.dart:208:53 • prefer_int_literals
+   info • Dependencies not sorted alphabetically • pubspec.yaml:36:3 • sort_pub_dependencies
+   info • Dependencies not sorted alphabetically • pubspec.yaml:67:3 • sort_pub_dependencies
+   info • Sort directive sections alphabetically • test/widget_test.dart:2:1 • directives_ordering
+
